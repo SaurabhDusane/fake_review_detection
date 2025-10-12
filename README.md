@@ -599,45 +599,6 @@ cors:
   headers: ["*"]
 ```
 
-## Contributing
-
-### Development Setup
-
-1. **Fork the repository**
-2. **Create a feature branch**
-```bash
-git checkout -b feature/amazing-feature
-```
-
-3. **Install development dependencies**
-```bash
-pip install -r requirements-dev.txt
-```
-
-4. **Run tests**
-```bash
-pytest tests/ -v --cov=models --cov=api
-```
-
-5. **Submit a pull request**
-
-### Code Style
-
-- **Python**: Follow PEP 8 guidelines
-- **Type Hints**: Use type annotations
-- **Documentation**: Docstrings for all functions
-- **Testing**: Maintain >90% test coverage
-
-### Commit Convention
-
-```
-feat: add new detection algorithm
-fix: resolve memory leak in video processing
-docs: update API documentation
-test: add unit tests for retrieval system
-refactor: optimize model inference pipeline
-```
-
 ## Acknowledgments
 
 - **OpenAI**: For CLIP and GPT models
@@ -655,5 +616,3 @@ refactor: optimize model inference pipeline
 - Docker containerization
 - Monitoring dashboard
 - Comprehensive documentation
-
----
