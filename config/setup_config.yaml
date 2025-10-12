@@ -1,0 +1,63 @@
+# Setup configuration for Fake News Detection System
+python_version: '3.10'
+docker_compose: true
+download_models: true
+init_database: true
+create_directories: true
+install_dependencies: true
+setup_monitoring: true
+
+# Model configuration
+models:
+  clip_model: 'openai/clip-vit-base-patch32'
+  blip_model: 'Salesforce/blip-image-caption-base'
+  bert_model: 'bert-base-uncased'
+  sentence_transformer: 'all-MiniLM-L6-v2'
+  sentence_transformer_large: 'all-mpnet-base-v2'
+
+# Database configuration
+database:
+  type: 'sqlite'
+  path: './data/fake_news_api.db'
+  backup_enabled: true
+  backup_interval: '24h'
+
+# Redis configuration
+redis:
+  host: 'localhost'
+  port: 6379
+  db: 0
+  password: null
+  max_connections: 100
+
+# API configuration
+api:
+  host: '0.0.0.0'
+  port: 8000
+  workers: 4
+  timeout: 300
+  max_request_size: '100MB'
+  rate_limit: 100
+
+# Monitoring configuration
+monitoring:
+  prometheus_enabled: true
+  grafana_enabled: true
+  alerting_enabled: true
+  dashboard_refresh_interval: 30
+
+# Security configuration
+security:
+  jwt_secret: 'your-secret-key-change-this'
+  token_expiry: 3600
+  cors_origins: ['*']
+  rate_limiting: true
+
+# Logging configuration
+logging:
+  level: 'INFO'
+  file: './logs/system.log'
+  max_size: '10MB'
+  backup_count: 5
+  format: '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+

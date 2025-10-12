@@ -1,0 +1,45 @@
+# Monitoring configuration for Fake News Detection System
+database_url: "sqlite:///./fake_news_api.db"
+redis_url: "redis://localhost:6379"
+
+# Email configuration for alerts
+email_config:
+  smtp_server: "smtp.gmail.com"
+  smtp_port: 587
+  from_email: "alerts@fakenewsdetection.com"
+  password: "your_app_password"
+  to_email: "admin@fakenewsdetection.com"
+
+# Webhook configuration for Slack/Discord alerts
+webhook_url: "https://hooks.slack.com/services/YOUR/SLACK/WEBHOOK"
+
+# Dashboard configuration
+dashboard:
+  refresh_interval: 30
+  auto_refresh: true
+  time_range: "24h"
+  
+# Alert thresholds
+alert_thresholds:
+  cpu_usage: 80.0
+  memory_usage: 85.0
+  gpu_usage: 90.0
+  model_accuracy: 0.7
+  error_rate: 0.1
+  inference_time: 5.0
+  throughput: 0.1
+  confidence_score: 0.5
+
+# Grafana configuration
+grafana:
+  admin_password: "admin"
+  dashboards_path: "monitoring/grafana/dashboards"
+  provisioning_path: "monitoring/grafana/provisioning"
+
+# Logging configuration
+logging:
+  level: "INFO"
+  file: "logs/monitoring.log"
+  max_size: "10MB"
+  backup_count: 5
+
