@@ -1,4 +1,4 @@
-# Advanced Fake News Video Detection System
+# Fake News Video Detection System
 
 A comprehensive multi-modal LLM-powered detection pipeline processing 1,000+ weekly video inputs using PyTorch and OpenCV, implementing retrieval and embedding systems with containerized (Docker) API deployment on AWS.
 
