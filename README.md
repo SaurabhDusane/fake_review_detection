@@ -657,6 +657,3 @@ refactor: optimize model inference pipeline
 - Comprehensive documentation
 
 ---
-
-**Built with ❤️ for combating misinformation and promoting media literacy**
-
