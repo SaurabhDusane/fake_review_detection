@@ -2,7 +2,7 @@
 
 A comprehensive multi-modal LLM-powered detection pipeline processing 1,000+ weekly video inputs using PyTorch and OpenCV, implementing retrieval and embedding systems with containerized (Docker) API deployment on AWS.
 
-## 🚀 Features
+## Features
 
 - **Multi-modal Detection**: Combines visual, textual, and audio analysis using state-of-the-art LLMs
 - **Real-time Processing**: Handles 1,000+ videos per week with optimized inference pipelines
@@ -12,7 +12,7 @@ A comprehensive multi-modal LLM-powered detection pipeline processing 1,000+ wee
 - **Prompt Engineering**: Advanced techniques achieving 30% accuracy improvement over baseline
 - **Robust Evaluation**: Comprehensive evaluation frameworks with detailed metrics
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Installation](#installation)
 - [Quick Start](#quick-start)
@@ -24,7 +24,7 @@ A comprehensive multi-modal LLM-powered detection pipeline processing 1,000+ wee
 - [Contributing](#contributing)
 - [License](#license)
 
-## 🛠️ Installation
+## Installation
 
 ### Prerequisites
 
@@ -77,7 +77,7 @@ python scripts/download_models.py
 python scripts/init_database.py
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Using Docker (Recommended)
 
@@ -128,7 +128,7 @@ cd monitoring
 streamlit run dashboard.py
 ```
 
-## 🏗️ Architecture
+## Architecture
 
 ### System Overview
 
@@ -176,7 +176,7 @@ streamlit run dashboard.py
 - **Dashboard**: Streamlit-based interactive monitoring interface
 - **Prometheus Integration**: Metrics collection and storage
 
-## 📚 API Documentation
+## API Documentation
 
 ### Authentication
 
@@ -303,7 +303,7 @@ The API returns standard HTTP status codes:
 }
 ```
 
-## 🤖 Model Training
+## Model Training
 
 ### Data Preparation
 
@@ -360,7 +360,7 @@ python evaluation/framework.py \
 - **Visual Augmentation**: Frame sampling, temporal jittering
 - **Synthetic Data**: Generated examples for rare cases
 
-## 📊 Monitoring
+## Monitoring
 
 ### Dashboard Access
 
@@ -418,7 +418,7 @@ alerts:
     channels: ["email", "slack", "webhook"]
 ```
 
-## 🚀 Deployment
+## Deployment
 
 ### Docker Deployment
 
@@ -489,7 +489,7 @@ serverless deploy
 - **Custom Metrics**: Application-specific monitoring
 - **Logging**: Centralized log management
 
-## 🧪 Testing
+## Testing
 
 ### Unit Tests
 ```bash
@@ -517,7 +517,7 @@ python scripts/benchmark.py \
   --output_dir benchmarks/results
 ```
 
-## 📈 Performance Optimization
+## Performance Optimization
 
 ### Model Optimization
 - **Quantization**: Reduce model size with minimal accuracy loss
@@ -537,7 +537,7 @@ python scripts/benchmark.py \
 - **Response Compression**: Gzip compression for responses
 - **CDN Integration**: Global content delivery
 
-## 🔧 Configuration
+## Configuration
 
 ### Environment Variables
 ```bash
@@ -599,7 +599,7 @@ cors:
   headers: ["*"]
 ```
 
-## 🤝 Contributing
+## Contributing
 
 ### Development Setup
 
@@ -638,11 +638,7 @@ test: add unit tests for retrieval system
 refactor: optimize model inference pipeline
 ```
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **OpenAI**: For CLIP and GPT models
 - **Hugging Face**: For transformer models and libraries
@@ -650,14 +646,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **FastAPI**: For high-performance API framework
 - **Streamlit**: For interactive dashboard development
 
-## 📞 Support
-
-- **Documentation**: [docs.fakenewsdetection.com](https://docs.fakenewsdetection.com)
-- **Issues**: [GitHub Issues](https://github.com/your-org/fake-news-detection/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-org/fake-news-detection/discussions)
-- **Email**: support@fakenewsdetection.com
-
-## 🔄 Changelog
+## Changelog
 
 ### Version 1.0.0 (2024-01-15)
 - Initial release
